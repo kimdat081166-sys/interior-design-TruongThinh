@@ -1,0 +1,14 @@
+interface:
+  display_name: Mặt bằng nội thất 2D
+  short_description: Đọc mặt bằng và bố trí công năng nội thất
+  default_prompt: Dùng $interior-space-planning để đọc mặt bằng có kích thước và đề
+    xuất hai cách bố trí phòng khách.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

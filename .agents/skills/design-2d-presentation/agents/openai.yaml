@@ -1,0 +1,14 @@
+interface:
+  display_name: Đồ họa 2D và trình bày thiết kế
+  short_description: Thiết kế bố cục, bảng hiệu và slide trình bày
+  default_prompt: Dùng $design-2d-presentation để chuyển concept và ảnh render thành
+    bộ slide duyệt phương án bằng tiếng Việt.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
